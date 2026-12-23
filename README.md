@@ -1,7 +1,7 @@
 # Cinematic-Vanilla-Plus
 Cinematic Vanilla+ · 1.0 RC1
 
-Minecraft Java 1.21.11 · Fabric Loader 0.20.1 · 客户端 · 依据 V1.4 清单
+Minecraft Java 1.21.11 · Fabric Loader 0.20.1 
 
 首次安装
 
